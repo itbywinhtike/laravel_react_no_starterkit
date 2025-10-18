@@ -10,8 +10,12 @@
     @inertiaHead
 </head>
 
+<!-- https://www.youtube.com/watch?v=Q6SO5bV5DLk&list=PL38wFHH4qYZVOnXxcS0NMGGmUsZky6JNG&index=9 -->
+
 <body>
+    @routes
     @inertia
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script
 </body>
 
 </html>
